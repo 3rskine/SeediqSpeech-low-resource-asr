@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![ESPnet](https://img.shields.io/badge/ESPnet-202401-green.svg)](https://github.com/espnet/espnet)
 [![License](https://img.shields.io/badge/License-Apache%202.0-orange.svg)](LICENSE)
-[![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/3rskine/seediq-asr)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/3rskine/SeediqSpeech-low-resource-asr/blob/main/demo_colab.ipynb)
 
 [**English**](README.md) | [**中文說明**](README_zh.md)
 
@@ -13,11 +13,13 @@
 
 ---
 
-## 🎮 線上體驗 (Online Demo)
+## 線上體驗 (Online Demo)
 
-本模型已部署至 Hugging Face Spaces，您可以直接在瀏覽器中錄音或上傳檔案進行測試：
+在 Google Colab 執行：開啟 notebook，選 **執行階段 → 全部執行**，最後一格會印出 `gradio.live` 連結，打開即可錄音或上傳賽德克語音檔。模型與解碼設定（beam size 10、CTC weight 0.3）和原本的 demo 相同。
 
-[**👉 點擊前往 SeediqSpeech ASR Demo**](https://huggingface.co/spaces/3rskine/seediq-asr)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/3rskine/SeediqSpeech-low-resource-asr/blob/main/demo_colab.ipynb)
+
+模型權重放在 Hugging Face：[3rskine/seediq-asr-model](https://huggingface.co/3rskine/seediq-asr-model)。原本的 Hugging Face Space 已暫停，因為 Hugging Face 不再讓免費帳號託管 Gradio Space。
 
 ---
 

@@ -3,7 +3,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
 [![ESPnet](https://img.shields.io/badge/ESPnet-202401-green.svg)](https://github.com/espnet/espnet)
 [![License](https://img.shields.io/badge/License-Apache%202.0-orange.svg)](LICENSE)
-[![Hugging Face Spaces](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Spaces-blue)](https://huggingface.co/spaces/3rskine/seediq-asr)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/3rskine/SeediqSpeech-low-resource-asr/blob/main/demo_colab.ipynb)
 
 [**English**](README.md) | [**中文說明**](README_zh.md)
 
@@ -13,11 +13,13 @@ This project is based on the [ESPnet](https://github.com/espnet/espnet) framewor
 
 ---
 
-## 🎮 Online Demo
+## Online Demo
 
-The model is deployed on Hugging Face Spaces. You can test it directly in your browser:
+Run the demo in Google Colab: open the notebook, choose **Runtime → Run all**, then use the `gradio.live` link printed at the end to record or upload Seediq speech. It uses the same model and decoding settings as the original demo (beam size 10, CTC weight 0.3).
 
-[**👉 Try SeediqSpeech ASR Demo**](https://huggingface.co/spaces/3rskine/seediq-asr)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/3rskine/SeediqSpeech-low-resource-asr/blob/main/demo_colab.ipynb)
+
+The model weights are on Hugging Face: [3rskine/seediq-asr-model](https://huggingface.co/3rskine/seediq-asr-model). The earlier Hugging Face Space is paused because Hugging Face no longer hosts Gradio Spaces on free accounts.
 
 ---
 
