@@ -27,9 +27,11 @@ The model is deployed on Hugging Face Spaces. You can test it directly in your b
 - [Model Architecture](#-model-architecture)
 - [Experiment History](#-experiment-history--optimization)
 - [Results](#-final-results-phase-2-final)
-- [Installation](#️-installation)
-- [Quick Start](#-quick-start)
+- [Install](#️-install)
+- [Usage](#-usage)
 - [Citation](#-citation)
+- [Contributing](#contributing)
+- [License](#-license)
 
 ---
 
@@ -100,7 +102,7 @@ Performance on the Test Set after resolving case/alignment issues and integratin
 
 ---
 
-## 🛠️ Installation
+## 🛠️ Install
 
 ### Requirements
 - **OS**: Linux (Ubuntu 20.04+ / WSL2)
@@ -129,7 +131,7 @@ pip install transformers==4.46.3 peft loralib tensorboard
 
 ---
 
-## 🚀 Quick Start
+## 🚀 Usage
 
 ### Full Training Pipeline
 ```bash
@@ -199,6 +201,10 @@ If you use this code or model in your research, please cite:
   - **[Mozilla Common Voice](https://moztw.org/common-voice/)**: Thanks to the MozTW community.
   - **Indigenous Language E-Learning Center**: For providing rich sentence corpora.
   - **NCCU ALCD**: For structured learning materials.
+
+## Contributing
+
+Questions, bug reports and pull requests are welcome. Please [open an issue](https://github.com/3rskine/SeediqSpeech-low-resource-asr/issues) first to discuss larger changes.
 
 ## 📄 License
 Apache License 2.0
